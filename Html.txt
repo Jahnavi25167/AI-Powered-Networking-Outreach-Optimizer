@@ -1,0 +1,51 @@
+<div class="container">
+  <h1>Professional Networking Outreach Optimizer</h1>
+
+  <div class="form-group">
+    <label>Full Name</label>
+    <input type="text" id="name" placeholder="Enter your name">
+  </div>
+
+  <div class="form-group">
+    <label>Skills</label>
+    <input type="text" id="skills" placeholder="e.g. Python, Web Development">
+  </div>
+
+  <div class="form-group">
+    <label>Career Goal</label>
+    <input type="text" id="goal" placeholder="e.g. Looking for internship in AI">
+  </div>
+
+  <div class="form-group">
+    <label>Target Person Name</label>
+    <input type="text" id="targetName" placeholder="Industry professional name">
+  </div>
+
+  <div class="form-group">
+    <label>Target Company</label>
+    <input type="text" id="company" placeholder="Company name">
+  </div>
+
+  <div class="form-group">
+    <label>Purpose</label>
+    <select id="purpose">
+      <option value="internship">Internship</option>
+      <option value="mentorship">Mentorship</option>
+      <option value="career guidance">Career Guidance</option>
+      <option value="job opportunity">Job Opportunity</option>
+    </select>
+  </div>
+
+  <button onclick="generateMessage()">Generate Message</button>
+
+  <div class="output">
+    <h2>Generated Message</h2>
+    <textarea id="outputMessage" rows="8"></textarea>
+
+    <h2>Follow-up Message</h2>
+    <textarea id="followUpMessage" rows="5"></textarea>
+
+    <h2>Confidence Score</h2>
+    <p id="confidence"></p>
+  </div>
+</div>

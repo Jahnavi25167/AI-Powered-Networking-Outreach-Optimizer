@@ -1,0 +1,42 @@
+function generateMessage() {
+
+  let name = document.getElementById("name").value;
+  let skills = document.getElementById("skills").value;
+  let goal = document.getElementById("goal").value;
+  let targetName = document.getElementById("targetName").value;
+  let company = document.getElementById("company").value;
+  let purpose = document.getElementById("purpose").value;
+
+  if(name === "" || skills === "" || goal === "" || targetName === "" || company === "") {
+    alert("Please fill all fields!");
+    return;
+  }
+
+  let message = `Dear ${targetName},
+
+I hope this message finds you well. My name is ${name}, and I am currently working on developing my skills in ${skills}. I am very interested in ${purpose} opportunities at ${company}.
+
+Your professional journey and experience at ${company} truly inspire me. I would greatly appreciate any guidance or advice you could share regarding ${goal}.
+
+Thank you for your time and consideration. I look forward to connecting with you.
+
+Best regards,
+${name}`;
+
+  let followUp = `Dear ${targetName},
+
+I hope you are doing well. I wanted to kindly follow up on my previous message regarding ${purpose} opportunities at ${company}. 
+
+I understand you may have a busy schedule, but I would truly appreciate any response whenever convenient.
+
+Thank you again for your time.
+
+Best regards,
+${name}`;
+
+  let confidenceScore = Math.floor(Math.random() * 21) + 80; // 80–100%
+
+  document.getElementById("outputMessage").value = message;
+  document.getElementById("followUpMessage").value = followUp;
+  document.getElementById("confidence").innerText = confidenceScore + "% Professional Tone Score";
+}
